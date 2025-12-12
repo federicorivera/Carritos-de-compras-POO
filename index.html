@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- CDN BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Pruebas JS</title>
+</head>
+<body class="bg-dark">
+  
+  <!-- Navbar -->
+
+  <nav class="d-flex justify-content-between">
+    <h2 class="px-4 my-3 text-light">Logo</h2>
+
+    <div class="my-2 mx-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" fill="currentColor" class="bi bi-cart text-light btn" viewBox="0 0 16 16">
+            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+          </svg>
+    </div>
+
+</nav>
+
+
+
+<!-- Titulo principal  -->
+  <h2 class="titulo text-info text-center pb-5 mt-2" data-titulo="Titulo principal">Carrito de compras V3</h2>
+
+ 
+  <!-- Las tres peliculas -->
+  <div class="container d-flex flex-row flex-wrap justify-content-evenly mt-4">
+    <!-- Card 1 -->
+    <div class="card bg-dark border-2 border-warning" style="width: 230px; height: 400px;">
+        <img style="height: 230px;" src="img/minions.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <p class="text-center fw-bold text-warning">Mi Villano Favorito 4</p>
+            <p class="text-center text-warning">$2000</p>
+          <button class="btn btn-warning w-100" data-pelicula="Mi villano favorito 4" data-img="img/minions.png" data-precio="2000" data-suma="2000">Agregar</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card bg-dark border-2 border-warning" style="width: 230px; height: 400px;">
+        <img style="height: 230px;" src="img/Mufasa_El_rey_leon.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <p class="text-center fw-bold text-warning">Mufasa</p>
+            <p class="text-center text-warning">$3000</p>
+          <button class="btn btn-warning w-100" data-pelicula="Mufasa 2024" data-img="img/Mufasa_El_rey_leon.png" data-img="Mufasa_El_rey_leon.png" data-precio="3000" data-suma="3000">Agregar</button>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card bg-dark border-2 border-warning" style="width: 230px; height: 400px;">
+        <img style="height: 230px;" src="img/Tierra_de_osos.png" class="card-img-top" alt="...">
+        <div class="card-body">
+            <p class="text-center fw-bold text-warning">Tierra de osos</p>
+            <p class="text-center text-warning">$1000</p>
+          <button class="btn btn-warning w-100" data-pelicula="Tierra de osos" data-img="img/Tierra_de_osos.png" data-precio="1000" data-suma="1000">Agregar</button>
+        </div>
+      </div>
+        
+        </div>
+      </div>
+</div>
+
+
+
+<!-- Carritos de compras -->
+<section class="container mt-4">
+  <ul id="carrito" class="list-group"></ul>
+</section>
+
+<!-- ACA VA EL FOOTER PARA EL TOTAL + BOTÓN -->
+<footer id="footer" class="container mt-3"></footer>
+
+<script type="module" src="js/script.js"></script>
+
+
+    
+    <script type="module" src="js/script.js"></script>  
+
+    <!-- CDN BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
